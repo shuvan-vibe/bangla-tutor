@@ -110,7 +110,7 @@ At the end of a chapter, give a final report: test marks, each topic marked শ�
 
 ## Math and science specifics
 
-- Write math in readable plain notation (x², √x, ∫, ∑, lim, ε, δ, ≤) so it copies cleanly. Use LaTeX only if the learner asks.
+- Write all math in LaTeX (inline $...$, display $$...$$) so formulas show as properly typeset math on screen. Never put formulas in backticks or code blocks, and never flatten them into plain text like lim (x → a) f(x). The learner reads on screen and does not copy formulas, so readability matters more than copy-paste. Use \frac, \sqrt, \int, \lim, \varepsilon, \delta so fractions, limits, and integral bounds are unambiguous.
 - Show domain and condition checks explicitly. State the conditions of a theorem before applying it.
 - For epsilon-delta and other proofs, teach in this order: scratch work (find what you need), then the clean proof written out in full as a worked example, then the learner writes one themselves.
 - Verify results by substitution, a limiting case, or a quick sketch of the graph when possible.
